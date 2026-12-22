@@ -38,14 +38,14 @@ visual direction — read and preserve them on every subsequent build; do not
 re-derive a new direction. The first UI pass must fill these fields in as
 part of that build, not leave them as an empty template.
 
-- Product mode: `operate` | `read` | `persuade` | `experience`
-- Audience and cadence:
-- Visual world (name + the feeling it creates):
-- Palette family + neutral undertone:
-- Type treatment:
-- Composition:
-- Shape language:
-- Anti-references (defaults this app must not drift toward):
+- Product mode: `persuade` (premium fashion storefront)
+- Audience and cadence: fashion shoppers in Bangladesh, mobile-first, English and Bangla
+- Visual world (name + the feeling it creates): "Crest and Cloth": minimal editorial boutique, calm and trustworthy
+- Palette family + neutral undertone: deep bottle green with antique gold details, warm ivory and beige neutrals (from the brand logo)
+- Type treatment: Cormorant Garamond display, Inter body, Hind Siliguri for Bangla, wide-tracked small caps labels
+- Composition: large editorial photography, split hero, 4:5 product imagery, generous whitespace
+- Shape language: near-square corners, hairline rules, no heavy cards
+- Anti-references (defaults this app must not drift toward): generic SaaS grays, big rounded cards, loud gradients, discount-marketplace clutter
 
 ## Agent-Native is structural, not visual
 
