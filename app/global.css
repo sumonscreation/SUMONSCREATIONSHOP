@@ -1,4 +1,8 @@
 @import "@fontsource-variable/inter";
+@import "@fontsource-variable/cormorant-garamond";
+@import "@fontsource/hind-siliguri/400.css";
+@import "@fontsource/hind-siliguri/500.css";
+@import "@fontsource/hind-siliguri/600.css";
 
 @import "tailwindcss";
 @import "@agent-native/toolkit/styles.css";
@@ -280,4 +284,65 @@
 }
 ::-webkit-scrollbar-thumb:hover {
   background: hsl(var(--muted-foreground) / 0.34);
+}
+
+/* Sumons Creation brand theme */
+@theme {
+  --font-sans: "Inter Variable", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cormorant Garamond Variable", "Hind Siliguri", Georgia, serif;
+  --color-gold: hsl(var(--gold));
+}
+:root {
+  --background: 40 33% 98%;
+  --foreground: 150 12% 9%;
+  --card: 40 33% 99%;
+  --card-foreground: 150 12% 9%;
+  --popover: 40 33% 99%;
+  --popover-foreground: 150 12% 9%;
+  --primary: 157 56% 15%;
+  --primary-foreground: 40 40% 97%;
+  --secondary: 37 31% 92%;
+  --secondary-foreground: 150 12% 12%;
+  --muted: 37 28% 93%;
+  --muted-foreground: 150 5% 38%;
+  --accent: 37 31% 90%;
+  --accent-foreground: 157 56% 15%;
+  --destructive: 4 66% 42%;
+  --border: 36 22% 86%;
+  --input: 36 18% 78%;
+  --ring: 157 40% 30%;
+  --gold: 39 49% 54%;
+  --radius: 0.125rem;
+}
+.dark {
+  --background: 156 18% 6%;
+  --foreground: 40 25% 93%;
+  --card: 156 16% 8%;
+  --card-foreground: 40 25% 93%;
+  --popover: 156 16% 8%;
+  --popover-foreground: 40 25% 93%;
+  --primary: 40 46% 66%;
+  --primary-foreground: 156 30% 8%;
+  --secondary: 155 12% 12%;
+  --secondary-foreground: 40 25% 93%;
+  --muted: 155 12% 13%;
+  --muted-foreground: 40 10% 66%;
+  --accent: 155 14% 15%;
+  --accent-foreground: 40 25% 93%;
+  --destructive: 4 70% 65%;
+  --border: 155 10% 18%;
+  --input: 155 10% 25%;
+  --ring: 40 46% 60%;
+}
+html { scroll-behavior: smooth; }
+html[lang="bn"] body { line-height: 1.7; }
+html[lang="bn"] *:not([data-logo] *) { letter-spacing: normal !important; }
+html[lang="bn"] h1, html[lang="bn"] h2 { line-height: 1.35; }
+.eyebrow { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; }
+html[lang="bn"] .eyebrow { font-size: 0.8125rem; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.7s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .rise { animation: none; }
 }
